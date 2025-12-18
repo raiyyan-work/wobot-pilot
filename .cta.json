@@ -1,0 +1,24 @@
+{
+  "projectName": "wobot-pilot",
+  "mode": "file-router",
+  "typescript": true,
+  "tailwind": true,
+  "packageManager": "npm",
+  "addOnOptions": {
+    "prisma": {
+      "database": "postgres"
+    }
+  },
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "eslint",
+    "prisma",
+    "compiler",
+    "form",
+    "shadcn",
+    "tanstack-query",
+    "start"
+  ]
+}
